@@ -1,6 +1,7 @@
 import React from "react"
 import NavBar from "./NavBar";
 import runitLogo from "../components/assets/RUNIT LOGO.jpg"
+import FaceLogLogo from "../components/assets/FaceLog Logo.png"
 import { LogOut } from "lucide-react";
 const projects = [
     {
@@ -8,7 +9,7 @@ const projects = [
         description:
            "FACELOG is a university face recognition attendance system built as a group project. I worked on the facial recognition module of the system. Front-end was developed with Figma, Flask, HTML5, CSS3 and Javascript. Collaborated with project team to Integrate a python face recognition library and backend using Python and MySQL.",
         tech: ["Python", "Flask", "MySQL", "Face Recognition", "HTML", "CSS"],
-        logo:
+        logo: FaceLogLogo
     },
      {
         title: "RunIT - To-Do List App",
