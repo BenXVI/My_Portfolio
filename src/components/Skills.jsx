@@ -25,7 +25,7 @@ const skills = [
 const Skills = () => {
     return (
         <section className="py-20 px-6 bg-gray-900 text-white">
-            <h2 className="text-4xl font-bold text-center mb-12 text-green-400">Skills</h2>
+            <h2 className="text-4xl font-bold text-center mb-12 text-green-400">My Skills</h2>
             <div className="grid gap-8 md:grid-cols-3">
                 {skills.map((skill, index) => (
                     <div 
